@@ -1,10 +1,15 @@
 Welcome to the CSATK2 wiki!  
 
 # Peak type information 
-Broad peaks:	[H3F3A, H3K27me3, H3K36me3, H3K4me1, H3K79me2, H3K9me1, H3K9me2, H3K9me3, H4K20me1]  
-Narrow peaks:	[H2AFZ, H3K27ac, H3K4me2, H3K4me3, H3K9ac, CTCF, MYC]  
-Mix peaks:	[RNA Pol II, SUZ12]   
+## 1. Broad peaks:  
+[H3F3A, H3K27me3, H3K36me3, H3K4me1, H3K79me2, H3K9me1, H3K9me2, H3K9me3, H4K20me1]    
 
+## 2. Narrow peaks:  
+[H2AFZ, H3K27ac, H3K4me2, H3K4me3, H3K9ac, CTCF, MYC]  
+
+## 3. Mix peaks:  
+[RNA Pol II, SUZ12]  
+   
 # Genome code
 **ATTENTION: if no need to do GO & Pathway Analysis, any number can be chosen as a genome code,as long as it is bigger than 0.**
 <table>
